@@ -1,0 +1,45 @@
+package TestNGTest;
+import org.testng.annotations.AfterClass;
+import org.testng.annotations.Test;
+
+import com.beust.jcommander.Parameters;
+
+import org.testng.annotations.BeforeClass;
+import org.testng.AssertJUnit;
+import org.openqa.selenium.Alert;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+import org.testng.Assert;
+import org.testng.annotations.AfterClass;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Test;
+
+import java.time.Duration;
+import java.util.HashMap;
+import java.util.Map;
+
+public class alerts{
+WebDriver driver;
+
+@Test
+public void dropdownvalidation() throws InterruptedException {
+	
+	driver=new ChromeDriver();
+	driver.get("https://the-internet.herokuapp.com/javascript_alerts");
+	WebElement alertbtn = driver.findElement(By.xpath("//button[text()='Click for JS Confirm']"));
+	alertbtn.click();
+	Alert alert=driver.switchTo().alert();
+	//okbutton
+	alert.accept();
+	//cancelbutton
+	alert.dismiss();
+	driver.quit();
+	
+}
+}
