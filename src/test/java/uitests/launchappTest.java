@@ -36,7 +36,7 @@ public class launchappTest extends baseTest {
 	
 	@Test	(priority=1, enabled=true)
 	public void NegativeLogin() {
-//		page.loggedin("abctyhgt", "wrongpwd");
+//		page.loggedin("tryeukfn", "wrongpwd");
 //		String error = driver.findElement(By.cssSelector("h3")).getText();
 //		Assert.assertTrue(error.contains("Username and password do not match any user in this service"));
 //		log.info("Error message is invalid creds is received successfully");
